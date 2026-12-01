@@ -40,7 +40,7 @@
     </div>
 
     <nav class="sidebar-nav" role="navigation">
-      {{ $data := index .Site.Data .Site.Language.Lang .Section "sidebar" }}
+      {{ $data := index hugo.Data .Site.Language.Lang .Section "sidebar" }}
       {{/* Extract current path - handle both /docs/xxx and /docs/docs/xxx patterns */}}
       {{- $currentPath := .RelPermalink -}}
       {{- $currentPath = strings.TrimPrefix "/docs/docs/" $currentPath -}}
