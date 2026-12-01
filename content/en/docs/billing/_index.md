@@ -1,6 +1,6 @@
 ---
 title: Billing
-description: "Podstack prepaid wallet. GPU time per second, jobs only while running, inference per token, extra disk per GB-hour. Top up with Razorpay."
+description: "Podstack prepaid wallet. GPU time per second, jobs only while running, inference per token, extra disk per GB-hour, storage per GB-day. Top up with Razorpay."
 weight: 80
 aliases:
   - /docs/billing/kyc/
@@ -19,6 +19,7 @@ Podstack has one way to pay: a prepaid wallet on the project. There is no monthl
 | --- | --- |
 | GPU instances | Per second from the hourly rate, from boot until you terminate them. |
 | Extra disk | Per GB-hour. |
+| [Storage](/docs/storage/) | Per GB-day. No ingress or egress fees. Minimum storage duration: 30 days. |
 | Dedicated IP | The hourly fee and transfer shown at launch. |
 | Jobs | Only while the job runs. |
 | Inference | Per token. |

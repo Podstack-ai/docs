@@ -22,6 +22,12 @@ The sidebar at [podstack.ai/app](https://podstack.ai/app) is grouped like this.
 | [Jobs](/docs/jobs/) | Run a script until it finishes. |
 | [Reservations](/docs/reservations/) | Request a quote for 16 to 1,024 GPUs. |
 
+## Storage
+
+| Item | Use it to |
+| --- | --- |
+| [Storage](/docs/storage/) | Keep objects in S3-compatible buckets. |
+
 ## AI services
 
 | Item | Use it to |

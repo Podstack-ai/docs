@@ -21,6 +21,6 @@ keywords:
 ssh-keygen -R ssh-<id>.cloud.podstack.ai
 ```
 
-**Disk is gone.** Terminate, an off schedule, and a deletion rule all delete the instance disk. There is no separate volume to reattach.
+**Disk is gone.** Terminate, an off schedule, and a deletion rule all delete the instance disk. There is no separate volume to reattach. Objects in [Storage](/docs/storage/) stay.
 
 **Instance stopped while you were away.** A project that cannot pay for the rest of the hour is shut down. Running instances are terminated. Check the wallet.

@@ -101,7 +101,7 @@ languages:
     contentDir: content/en
     title: Podstack Docs
     params:
-      description: "Podstack docs for GPU cloud, jobs, inference, endpoints, functions, deploy, reservations, and the prepaid wallet."
+      description: "Podstack docs for GPU cloud, object storage, jobs, inference, endpoints, functions, deploy, reservations, and the prepaid wallet."
 
 # GA4 web stream shared with podstack.ai. layouts/partials/analytics.html
 # loads it on section pages and doc pages, and only runs the tag when
@@ -123,10 +123,10 @@ markup:
         title: true
 
 params:
-  description: "Podstack docs for GPU cloud, jobs, inference, endpoints, functions, deploy, reservations, and the prepaid wallet. GPU time is billed per second. Prices show in INR for India and USD elsewhere."
+  description: "Podstack docs for GPU cloud, object storage, jobs, inference, endpoints, functions, deploy, reservations, and the prepaid wallet. GPU time is billed per second. Storage is billed per GB-day. Prices show in INR for India and USD elsewhere."
 
   seo:
-    keywords: "Podstack, GPU cloud, GPU instances, jobs, OpenAI-compatible inference, podstack.ai/api/v1, ps_live_, endpoints, functions, deploy, reservations, prepaid wallet, per-second GPU billing, Razorpay"
+    keywords: "Podstack, GPU cloud, GPU instances, object storage, S3-compatible storage, storage.podstack.ai, jobs, OpenAI-compatible inference, podstack.ai/api/v1, ps_live_, endpoints, functions, deploy, reservations, prepaid wallet, per-second GPU billing, GB-day, Razorpay"
     ogImage: /images/og-image.png
 
     # Competitor comparison keywords for rich snippets
