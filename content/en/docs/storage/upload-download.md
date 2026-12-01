@@ -25,13 +25,15 @@ aws configure set default.s3.addressing_style path
 
 ## CLI upload
 
-CLI 1.3.0 uploads one file with `podstack storage push`. It uses your `ps_live_` login, quotes the added monthly cost, uploads the file, and prints the object key and the byte count.
+CLI 1.3.0 uploads one file with `podstack storage push`. CLI 1.4.0 also uploads a directory with `--recursive` and downloads with `podstack storage pull`. Both use your `ps_live_` login. `push` quotes the added monthly cost, uploads, and prints the object key and the byte count.
 
 ```sh
 podstack storage push datasets weights/model.bin ./model.bin
+podstack storage push datasets weights ./data --recursive
+podstack storage pull datasets/weights/model.bin ./model.bin
 ```
 
-The table output prints `Estimated added monthly cost`, then `USD per GB-month`, then `Uploaded weights/model.bin to datasets` and the byte count. The amounts come from the API for that file. `push` refuses a directory. There is no `podstack storage pull` or `podstack storage get`.
+The table output prints `Estimated added monthly cost`, then `USD per GB-month`, then `Uploaded weights/model.bin to datasets` and the byte count. The amounts come from the API for that file. `pull` prints `Downloaded weights/model.bin to ./model.bin` and the byte count. A directory download uses `--recursive`. Attaching the bucket as a folder is on [Mount](/docs/storage/mount/).
 
 `podstack storage rm datasets weights/model.bin` quotes the early-delete charge and waits for confirmation. `--yes` confirms it. Omit the key to delete the bucket. See [Pricing](/docs/storage/pricing/).
 
@@ -65,8 +67,6 @@ force_path_style = true
 rclone copy ./data podstack:datasets/data --progress
 rclone copy podstack:datasets/data ./data --progress
 ```
-
-Mounting that remote is on [Mount](/docs/storage/mount/).
 
 ## boto3
 

@@ -101,4 +101,4 @@ On [Storage](https://podstack.ai/app/storage), under **Access keys**:
 3. Copy the secret from the line that says it is shown once.
 4. The list keeps the name and the `PS` access key id. **Revoke** turns that key off.
 
-Create a key before you [launch a machine with a bucket attached](/docs/storage/mount/). The launch copies the newest key that is not revoked into the machine. With no key, the machine still receives the bucket name, region, and endpoint, and it does not receive a secret.
+Attaching a bucket to a machine is on [Mount](/docs/storage/mount/). That step uses the bucket you pick at launch, or `podstack storage mount`.
