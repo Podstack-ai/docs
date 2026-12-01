@@ -8,7 +8,7 @@ keywords:
 
 # FAQs
 
-**How am I billed?** GPU instances are billed for the time they run, pro-rated by the second from the hourly rate, from boot until you terminate them. Extra disk is billed per GB-hour. Jobs are billed for the time they run. Inference is billed per token. Every project has its own wallet. There is no monthly or annual subscription.
+**How am I billed?** GPU instances are billed for the time they run, pro-rated by the second from the hourly rate, from boot until you terminate them. Extra disk is billed per GB-hour. Storage is billed per GB-day. No ingress or egress fees. Minimum storage duration: 30 days. Jobs are billed for the time they run. Inference is billed per token. Every project has its own wallet. There is no monthly or annual subscription.
 
 **Where are prices?** In the console and on [podstack.ai/#pricing](https://podstack.ai/#pricing). India sees INR. Everywhere else sees USD.
 

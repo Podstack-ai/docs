@@ -24,6 +24,9 @@
     - title: Troubleshooting
       slug: troubleshooting
 
+- title: Storage
+  path: storage
+
 - title: Jobs
   slug: jobs
   pages:

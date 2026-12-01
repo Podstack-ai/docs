@@ -4,11 +4,8 @@ description: "Instance disk on Podstack, extra disk billed per GB-hour, and opti
 weight: 50
 aliases:
   - /docs/gpu-cloud/storage-and-data/
-  - /docs/storage/
   - /docs/storage/file-storage/
   - /docs/storage/nfs-volumes/
-  - /docs/storage/object-storage/
-  - /docs/sdk/storage/
 keywords:
   - disk
   - dedicated IP
@@ -17,7 +14,7 @@ keywords:
 
 # Disk and network
 
-Podstack does not offer a shared filesystem or an object store. Each instance has its own disk. Terminating the instance deletes that disk.
+Each instance has its own disk. Terminating the instance deletes that disk. There is no shared filesystem. Objects that should outlive the instance go in [Storage](/docs/storage/).
 
 ## Disk
 

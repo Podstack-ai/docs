@@ -1,6 +1,6 @@
 ---
 title: Documentation
-description: "How Podstack GPU Cloud, Jobs, Inference, Endpoints, Functions, Deploy, Reservations, and the prepaid wallet work."
+description: "How Podstack GPU Cloud, Storage, Jobs, Inference, Endpoints, Functions, Deploy, Reservations, and the prepaid wallet work."
 keywords:
   - Podstack docs
   - GPU cloud
@@ -15,6 +15,7 @@ Podstack is the console at [podstack.ai](https://podstack.ai). You rent GPUs, ru
 | Product | What it does |
 | --- | --- |
 | [GPU Cloud](/docs/gpu-cloud/) | Launch a dedicated machine. Billed per second from the hourly rate, from boot until you terminate it. |
+| [Storage](/docs/storage/) | S3-compatible buckets at `https://storage.podstack.ai`. Billed per GB-day. |
 | [Jobs](/docs/jobs/) | Run a script on a GPU until it finishes. You pay for the time the job runs. |
 | [Inference](/docs/inference/) | Open models on an OpenAI-compatible API at `https://podstack.ai/api/v1`. Billed per token. |
 | [Endpoints](/docs/endpoints/) | A Hugging Face model on dedicated GPUs that can scale to zero. |

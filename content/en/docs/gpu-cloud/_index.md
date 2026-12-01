@@ -39,7 +39,7 @@ The board is the list of GPUs. These docs do not copy that list or its prices. O
 - A disk. The launch wizard includes 100 GB. Extra disk, where the machine allows it, is billed per GB-hour. See [Disk and network](/docs/gpu-cloud/disk-and-network/).
 - An environment: a framework image, a base image with CUDA drivers, or a VM when that machine can run one.
 
-There is no shared network volume, no object store, and no separate MLOps product on this console. Data on the instance disk is deleted when you terminate the machine.
+There is no shared network volume and no separate MLOps product on this console. Data on the instance disk is deleted when you terminate the machine. Objects you need to keep go in [Storage](/docs/storage/).
 
 ## In this section
 

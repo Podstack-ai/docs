@@ -39,6 +39,7 @@ Billable and destructive calls need `confirm=True`. `dry_run=True` returns the r
 | [Endpoints](/docs/sdk/endpoints/) | Create and delete a dedicated endpoint |
 | [Inference](/docs/sdk/inference/) | Chat, streaming, embeddings |
 | [Wallet and pricing](/docs/sdk/wallet/) | Balance, transactions, `price_per_hour` |
+| [Storage](/docs/storage/) | `client.usage(bucket=None)` |
 | [Tool calling](/docs/sdk/tools/) | `podstack.tools()` for OpenAI and Anthropic schemas |
 | [MCP](/docs/sdk/mcp/) | `python -m podstack.mcp` |
 | [Errors](/docs/sdk/errors/) | `NotAvailableYet`, `confirm=True`, and the other exceptions |
