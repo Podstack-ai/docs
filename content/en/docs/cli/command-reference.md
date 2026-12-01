@@ -10,7 +10,7 @@ keywords:
 
 # CLI command reference
 
-These commands match podstack 1.2.0. `podstack storage` arrived in 1.3.0 and is on [Storage](/docs/storage/quickstart/). A global flag applies to every command:
+These commands match podstack 1.2.0. `podstack storage` arrived in 1.3.0 and is on [Storage](/docs/storage/quickstart/). `mount`, `unmount`, `mounts`, and `pull` arrived in 1.4.0 and are on [Mount](/docs/storage/mount/). A global flag applies to every command:
 
 ```sh
 podstack --output json gpu types list

@@ -36,6 +36,6 @@ A `ps_live_` key calls `https://podstack.ai/api/v1`. That is the CLI and the [Py
 ## In this section
 
 - [Quickstart](/docs/storage/quickstart/) — create a bucket, pick a region, and create a storage access key. Console, CLI 1.3.0, and Python SDK 1.11.0.
-- [Upload and download](/docs/storage/upload-download/) — `podstack storage push`, the AWS CLI, rclone, boto3, and presigned URLs.
-- [Mount](/docs/storage/mount/) — rclone inside a GPU machine or container, including a restart unit and the launch-time bucket attachment.
+- [Upload and download](/docs/storage/upload-download/) — `podstack storage push` and `pull`, the AWS CLI, rclone, boto3, and presigned URLs.
+- [Mount](/docs/storage/mount/) — pick a bucket at launch and read it at `/workspace/storage`, or attach another bucket with `podstack storage mount` in CLI 1.4.0.
 - [Pricing](/docs/storage/pricing/) — GB-day billing, no ingress or egress fees, and the 30-day minimum.
