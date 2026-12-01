@@ -26,6 +26,15 @@
 
 - title: Storage
   path: storage
+  pages:
+    - title: Quickstart
+      slug: quickstart
+    - title: Upload and download
+      slug: upload-download
+    - title: Mount
+      slug: mount
+    - title: Pricing
+      slug: pricing
 
 - title: Jobs
   slug: jobs

@@ -90,7 +90,7 @@
     </button>
     {{ if eq .Section "docs" }}
       {{/* Render docs sidebar structure inside mobile menu for docs pages */}}
-      {{ $data := index .Site.Data .Site.Language.Lang .Section "sidebar" }}
+      {{ $data := index hugo.Data .Site.Language.Lang .Section "sidebar" }}
       {{- $currentPath := .RelPermalink -}}
       {{- $currentPath = strings.TrimPrefix "/docs/docs/" $currentPath -}}
       {{- $currentPath = strings.TrimPrefix "/docs/" $currentPath -}}

@@ -12,7 +12,7 @@ keywords:
 
 `podstack` is the command-line tool for [podstack.ai](https://podstack.ai). Release 1.2.0 talks to `https://podstack.ai/api/v1`.
 
-It can list GPUs and live rates, launch instances, copy files over SSH, submit jobs, call hosted inference, list functions, and connect a coding agent. Rates and specs are printed from the API. The CLI does not ship a price table. Object storage commands are on [Storage](/docs/storage/).
+It can list GPUs and live rates, launch instances, copy files over SSH, submit jobs, call hosted inference, list functions, and connect a coding agent. Rates and specs are printed from the API. The CLI does not ship a price table. Object storage commands (`podstack storage` in CLI 1.3.0) are on [Storage](/docs/storage/quickstart/).
 
 ```sh
 podstack --version
