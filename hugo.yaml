@@ -123,6 +123,9 @@ markup:
         title: true
 
 params:
+  # Microsoft Clarity project shared with podstack.ai. layouts/partials/clarity.html loads it on every docs
+  # page (through analytics.html) and the 404 page, only on docs.podstack.ai, after the page has loaded.
+  clarityProjectID: w1kq1fbir9
   description: "Podstack docs for GPU cloud, object storage, jobs, inference, endpoints, functions, deploy, reservations, and the prepaid wallet. GPU time is billed per second. Storage is billed per GB-day. Prices show in INR for India and USD elsewhere."
 
   seo:
