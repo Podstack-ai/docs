@@ -1,0 +1,19 @@
+{{- /* Microsoft Clarity on every docs page, only on docs.podstack.ai. The tag waits for load / idle. */ -}}
+{{- with site.Params.clarityProjectID }}
+<script>
+(function(){
+  if (location.hostname !== "docs.podstack.ai") return;
+  window.clarity = window.clarity || function(){ (window.clarity.q = window.clarity.q || []).push(arguments); };
+  function boot(){
+    if (window.__psClarityBooted) return;
+    window.__psClarityBooted = 1;
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.clarity.ms/tag/" + encodeURIComponent("{{ . }}");
+    document.head.appendChild(s);
+  }
+  function later(){ if (window.requestIdleCallback) requestIdleCallback(boot, { timeout: 2500 }); else setTimeout(boot, 1); }
+  if (document.readyState === "complete") later(); else window.addEventListener("load", later);
+})();
+</script>
+{{- end }}
