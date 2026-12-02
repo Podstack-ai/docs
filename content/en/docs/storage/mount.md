@@ -1,6 +1,6 @@
 ---
 title: Mount
-description: "Attach a Podstack Storage bucket when you launch a machine, or mount another bucket with the CLI. Files show up as a folder."
+description: "Attach a Global Drive bucket when you launch a VM, or mount another bucket on a VM with the CLI. Containers and jobs cannot mount buckets."
 weight: 40
 keywords:
   - storage mount
@@ -11,13 +11,17 @@ keywords:
 
 # Mount
 
-A bucket can show up as a folder on a machine. Files you put in that folder stay in the bucket after the machine stops. Uploading and downloading without a folder is on [Upload and download](/docs/storage/upload-download/).
+A bucket can show up as a folder on a VM instance. Files you put in that folder stay in the bucket after the machine stops. Uploading and downloading without a folder is on [Upload and download](/docs/storage/upload-download/).
+
+Mounting needs a VM. A container environment (the base image or a framework image) and a job cannot mount a bucket. From those, use `podstack storage push` and `pull`, or any S3 client.
 
 These commands are in CLI 1.4.0.
 
 ## Attach a bucket at launch
 
-On the GPU launch screen, the price summary has a **Storage** dropdown. **No bucket** is the default. Pick a bucket and launch.
+On the GPU launch screen, choose the **VM** environment. The **Access** step then has a **Storage** dropdown. **No bucket** is the default. Pick a bucket and launch.
+
+With a container environment the dropdown is not shown, and the API refuses `storage_bucket` for a container or a job with `400`.
 
 The bucket appears at `/workspace/storage`. The instance page shows that path and one of these statuses:
 
@@ -79,7 +83,7 @@ podstack storage push datasets weights ./data --recursive
 
 ## After the machine stops
 
-The instance disk is deleted when you terminate the instance, when an off schedule stops it, or when a deletion rule deletes it. The bucket is not. On the next machine, pick the same bucket at launch, or mount it again, and the files are in the folder.
+The instance disk is deleted when you terminate the instance, when an off schedule stops it, or when a deletion rule deletes it. The bucket is not. On the next VM, pick the same bucket at launch, or mount it again, and the files are in the folder.
 
 Deleting or replacing an object can still be billed for the rest of the 30-day minimum. See [Pricing](/docs/storage/pricing/).
 
@@ -93,5 +97,5 @@ Deleting or replacing an object can still be billed for the rest of the 30-day m
 | 21 | No bucket with that name is in this project. Check the name with `podstack storage ls`. |
 | 22 | This command needs an administrator on the machine before it can attach the folder. |
 | 23 | Setup did not finish. If there is no terminal, run the command again with `--yes`. |
-| 24 | This machine cannot attach a bucket as a folder. |
+| 24 | This machine cannot attach a bucket as a folder. Containers cannot; launch a VM, or use `push` and `pull`. |
 | 30 | The folder is attached until this machine reboots. `--persist` could not keep it across a reboot. |

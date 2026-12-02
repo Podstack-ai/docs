@@ -101,4 +101,4 @@ On [Storage](https://podstack.ai/app/storage), under **Access keys**:
 3. Copy the secret from the line that says it is shown once.
 4. The list keeps the name and the `PS` access key id. **Revoke** turns that key off.
 
-Attaching a bucket to a machine is on [Mount](/docs/storage/mount/). That step uses the bucket you pick at launch, or `podstack storage mount`.
+Attaching a bucket to a VM is on [Mount](/docs/storage/mount/). That step uses the bucket you pick when you launch a VM, or `podstack storage mount`. Containers and jobs cannot mount buckets.

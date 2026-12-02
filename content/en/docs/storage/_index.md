@@ -6,6 +6,7 @@ aliases:
   - /docs/storage/object-storage/
   - /docs/sdk/storage/
 keywords:
+  - Global Drive
   - object storage
   - S3
   - SigV4
@@ -15,7 +16,7 @@ keywords:
 
 # Storage
 
-Podstack Storage is S3-compatible object storage. The endpoint is `https://storage.podstack.ai`. Clients sign requests with SigV4. A storage access key id is prefixed `PS`.
+Podstack Storage is S3-compatible object storage. The console and podstack.ai call it **Global Drive**. The endpoint is `https://storage.podstack.ai`. Clients sign requests with SigV4. A storage access key id is prefixed `PS`.
 
 A bucket lives in Storage. The disk on a GPU instance is separate. Terminating that instance, an off schedule, and a deletion rule delete the instance disk. They leave buckets in place. See [Disk and network](/docs/gpu-cloud/disk-and-network/) and [Mount](/docs/storage/mount/).
 
@@ -37,5 +38,5 @@ A `ps_live_` key calls `https://podstack.ai/api/v1`. That is the CLI and the [Py
 
 - [Quickstart](/docs/storage/quickstart/) — create a bucket, pick a region, and create a storage access key. Console, CLI 1.3.0, and Python SDK 1.11.0.
 - [Upload and download](/docs/storage/upload-download/) — `podstack storage push` and `pull`, the AWS CLI, rclone, boto3, and presigned URLs.
-- [Mount](/docs/storage/mount/) — pick a bucket at launch and read it at `/workspace/storage`, or attach another bucket with `podstack storage mount` in CLI 1.4.0.
+- [Mount](/docs/storage/mount/) — pick a bucket when you launch a VM and read it at `/workspace/storage`, or attach another bucket on a VM with `podstack storage mount` in CLI 1.4.0. Containers and jobs cannot mount buckets.
 - [Pricing](/docs/storage/pricing/) — GB-day billing, no ingress or egress fees, and the 30-day minimum.
