@@ -27,6 +27,10 @@ The console guide states: the first top-up of $5 or more is doubled to $10, once
 
 When Razorpay confirms payment, credits are added to the wallet. If you close the window, use **Check** on a pending top-up.
 
+## Credit codes
+
+A sponsored credit code adds a fixed amount of GPU credit to a project. Redeem one at `https://podstack.ai/redeem/<CODE>`, in the **Have a credit code?** box on Billing, or with `?code=<CODE>` on an [Open in Podstack](/docs/guides/open-in-podstack/) link. A project owner or admin with a verified email redeems it. Each code works once per person and once per project, and stops at its cap or expiry. A credit code doesn't count as a first top-up and earns no top-up bonus.
+
 ## Activity
 
 Filter the last 7, 30, 90, or 365 days, and by service: GPU Cloud, Jobs, Inference, Endpoints, Functions, and Deploy. Inference requests are listed by model with input and output token counts. The balance is charged for inference a whole cent at a time. The request log shows the exact cost.

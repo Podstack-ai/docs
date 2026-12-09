@@ -21,6 +21,8 @@ INTRO = """# Podstack Documentation
 
 > Podstack is the console at https://podstack.ai. GPU instances are billed per second from the hourly rate, from boot until you terminate them. Extra disk is billed per GB-hour. Object storage is S3-compatible at https://storage.podstack.ai and is billed per GB-day. No ingress or egress fees. Minimum storage duration: 30 days. Jobs are billed only while they run. Inference is billed per token from a prepaid wallet. There is no monthly or annual subscription. Prices show in INR for India and USD elsewhere. The OpenAI-compatible API is https://podstack.ai/api/v1 with keys that start with ps_live_. Storage access keys are prefixed PS. The podstack CLI is release 1.2.0. The Python package is podstack 1.8.0 or newer: pip install podstack (https://pypi.org/project/podstack/1.8.0/). Version 1.8.0 replaces the old notebook API.
 
+Open a GitHub, Colab, Kaggle or Hugging Face notebook, model or paper on a GPU by putting https://podstack.ai/open/ in front of its link (https://docs.podstack.ai/docs/guides/open-in-podstack/). Run a script on a GPU from a GitHub workflow with Podstack-ai/run-gpu@v1 (https://docs.podstack.ai/docs/guides/github-actions/). Instances can clone a GitHub repository at launch (github_repo). Sponsored credit codes are redeemed at https://podstack.ai/redeem/<CODE>.
+
 Live model ids and rates: https://podstack.ai/app/models and GET https://podstack.ai/api/v1/models. Live GPU rates: https://podstack.ai/#pricing.
 """
 
