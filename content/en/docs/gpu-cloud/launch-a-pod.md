@@ -35,6 +35,19 @@ The instance shows up under [Instances](/docs/gpu-cloud/instances/) when it boot
 
 You can also add a dedicated public IPv4. See [Disk and network](/docs/gpu-cloud/disk-and-network/). Port 22 is not forwarded. SSH stays on the instance SSH command.
 
+## GitHub repository
+
+In the wizard, enter `owner/repo` or a github.com link, and a branch if you want one other than the default. Once the machine is running, Podstack clones it to `/workspace/<repo>`. Private repositories need your GitHub connection (connect GitHub in Notebooks); its token is used for that clone only and is never stored on the machine. To pull or push a private repository later, sign in to git on the machine.
+
+From the API, send `github_repo` with the launch:
+
+```json
+POST https://podstack.ai/api/v1/instances
+{ "...": "...", "github_repo": { "repo": "owner/repo", "branch": "main" } }
+```
+
+`"github_repo": "owner/repo"` also works.
+
 **Review.** The price is the machine plus extra disk plus a dedicated IP if you asked for one. The launch is refused if the wallet does not cover the first hour, or if the price moved up since the wizard showed it.
 
 Boot time depends on the machine and the image. The wizard shows an estimate. A machine marked instant boot is usually up in about a minute before the environment finishes loading.

@@ -171,6 +171,10 @@
   pages:
     - title: CLI, SDK, or MCP
       slug: cli-sdk-mcp
+    - title: Open in Podstack
+      slug: open-in-podstack
+    - title: GitHub Actions
+      slug: github-actions
     - title: Not available yet
       slug: not-available
 
