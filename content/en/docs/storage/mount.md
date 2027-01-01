@@ -79,13 +79,13 @@ podstack storage push datasets weights/model.bin ./model.bin
 podstack storage push datasets weights ./data --recursive
 ```
 
-`pull` without a destination saves the file in the current directory, using the object name. A prefix needs `--recursive`. `push` quotes the added monthly cost, then uploads. `get` is another name for `pull`.
+`pull` without a destination saves the file in the current directory, using the object name. A prefix needs `--recursive`. `push` quotes the prepaid charge, then uploads. Every upload is billed for the 30-day minimum, including replacements. `get` is another name for `pull`.
 
 ## After the machine stops
 
 The instance disk is deleted when you terminate the instance, when an off schedule stops it, or when a deletion rule deletes it. The bucket is not. On the next VM, pick the same bucket at launch, or mount it again, and the files are in the folder.
 
-Deleting or replacing an object can still be billed for the rest of the 30-day minimum. See [Pricing](/docs/storage/pricing/).
+Re-uploading the same key or the same content is a new upload and is billed again. The charge is taken when the upload completes. Deleting a file does not refund that prepaid period. See [Pricing](/docs/storage/pricing/).
 
 ## Troubleshooting
 

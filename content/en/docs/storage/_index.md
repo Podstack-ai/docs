@@ -1,6 +1,6 @@
 ---
 title: Storage
-description: "S3-compatible object storage at https://storage.podstack.ai. SigV4, access keys prefixed PS, billed per GB-day."
+description: "S3-compatible object storage at https://storage.podstack.ai. SigV4, access keys prefixed PS. Every upload is billed for the 30-day minimum, including replacements."
 weight: 25
 aliases:
   - /docs/storage/object-storage/
@@ -39,4 +39,4 @@ A `ps_live_` key calls `https://podstack.ai/api/v1`. That is the CLI and the [Py
 - [Quickstart](/docs/storage/quickstart/) — create a bucket, pick a region, and create a storage access key. Console, CLI 1.3.0, and Python SDK 1.11.0.
 - [Upload and download](/docs/storage/upload-download/) — `podstack storage push` and `pull`, the AWS CLI, rclone, boto3, and presigned URLs.
 - [Mount](/docs/storage/mount/) — pick a bucket when you launch a VM and read it at `/workspace/storage`, or attach another bucket on a VM with `podstack storage mount` in CLI 1.4.0. Containers and jobs cannot mount buckets.
-- [Pricing](/docs/storage/pricing/) — GB-day billing, no ingress or egress fees, and the 30-day minimum.
+- [Pricing](/docs/storage/pricing/) - every upload is billed for the 30-day minimum, including replacements. No ingress or egress fees.
