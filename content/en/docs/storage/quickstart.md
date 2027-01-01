@@ -88,7 +88,7 @@ with Podstack() as client:
     print(bill["stored_gb"], bill["usd_per_gb_day"], bill["month_cost_usd"])
 ```
 
-`usage(bucket="datasets")` returns that bucket's `stored_gb`, `usd_per_gb_day`, `usd_per_gb_month`, `month_cost_usd`, `projected_month_usd`, and `early_delete` lines with the object key and `days_remaining`. `storage_buckets()` lists every bucket. `storage_history(bucket=None)` is the daily series; pass `bucket` to limit it to one bucket.
+`usage(bucket="datasets")` returns that bucket's `stored_gb`, `usd_per_gb_day`, `usd_per_gb_month`, and `month_cost_usd` - the prepaid amount charged this month. `quote_upload` estimates the prepaid charge. `storage_buckets()` lists every bucket. `storage_history(bucket=None)` lists upload charges; pass `bucket` to limit it to one bucket.
 
 ## Access keys
 
