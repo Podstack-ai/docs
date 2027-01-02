@@ -26,3 +26,34 @@
   text-shadow: var(--callout-info-anchor-text-shadow);
 }
 
+#article-body blockquote.warning {
+  border: none;
+  background: var(--callout-warning-background);
+  color: var(--callout-warning-color);
+}
+
+#article-body blockquote.warning p,
+#article-body blockquote.warning strong,
+#article-body blockquote.warning li {
+  color: var(--callout-warning-color);
+}
+
+#article-body blockquote.warning > p:first-child > strong:first-child {
+  font-size: 1.4em;
+  margin-right: var(--padding_d2);
+}
+
+#article-body blockquote.warning li {
+  margin: 0 var(--padding_d2);
+}
+
+#article-body blockquote.warning code {
+  background: var(--callout-warning-foreground);
+}
+
+#article-body blockquote.warning a {
+  color: var(--callout-warning-anchor);
+  text-shadow: var(--callout-warning-anchor-text-shadow);
+  text-decoration: underline;
+}
+

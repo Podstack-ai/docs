@@ -30,3 +30,5 @@ These guides match the console at [podstack.ai/app](https://podstack.ai/app).
 5. Install the [CLI](/docs/cli/) or the [Python SDK](/docs/sdk/) when you want the same actions from a terminal or a script.
 
 The [console map](/docs/getting-started/console/) lists every product in the sidebar. [CLI, SDK, or MCP](/docs/guides/cli-sdk-mcp/) says which surface to use.
+
+Keep files you need after an instance ends on [Global Drive](/docs/storage/). The instance disk is deleted when the instance is terminated, and that data cannot be recovered.

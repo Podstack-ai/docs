@@ -39,4 +39,10 @@ Filter the last 7, 30, 90, or 365 days, and by service: GPU Cloud, Jobs, Inferen
 
 A launch needs a balance that covers the first hour. Calls that the wallet cannot cover return an error asking you to add credits.
 
-While something is running, Podstack emails owners and admins at about two hours of runway and again at about thirty minutes. When the balance cannot cover the work, running instances are terminated, jobs are cancelled, and endpoints are deleted. Disks on those instances are lost.
+Keep enough wallet balance for the planned run time.
+
+While something is running, Podstack emails owners and admins at about two hours of runway and again at about thirty minutes.
+
+When a project's balance cannot cover the rest of each running instance's current billed hour plus one more hour, owners and admins are emailed and each instance is deleted at the end of its current hour unless they top up first. The metering job runs about every 5 minutes and deletes on the last run before the hour ends.
+
+Separately, if the balance is zero or cannot cover the next 6 minutes of current usage, running instances are terminated, jobs are cancelled, and endpoints are deleted. The default grace is 0. Disks on those instances are lost, and that data cannot be recovered. Store critical data on [Global Drive](/docs/storage/), which persists independently of instances.

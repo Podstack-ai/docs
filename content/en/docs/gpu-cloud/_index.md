@@ -28,7 +28,7 @@ GPU Cloud was formerly called QuickPod. Links under `/docs/quickpod/` still open
 
 GPU Cloud is the live board of machines you can launch. Each card is a GPU that is free right now. Prices on the card include the machine. Extra disk is separate. You pay for the time the instance runs, pro-rated by the second from the hourly rate, from boot until you terminate it. Charges come out of the project wallet.
 
-Each offer is **Secured** or **Community** capacity. The two are priced and stocked separately. An offer that does not name a class is Secured.
+Each offer is **Trusted** (also shown as Secured) or **Community** capacity. The two are priced and stocked separately. An offer that does not name a class is Trusted (also shown as Secured). Use Trusted instances for long-running jobs.
 
 The board is the list of GPUs. These docs do not copy that list or its prices. Open [podstack.ai/app](https://podstack.ai/app) or [podstack.ai/#pricing](https://podstack.ai/#pricing). India is shown in INR. Every other location is shown in USD.
 
@@ -39,7 +39,7 @@ The board is the list of GPUs. These docs do not copy that list or its prices. O
 - A disk. The launch wizard includes 100 GB. Extra disk, where the machine allows it, is billed per GB-hour. See [Disk and network](/docs/gpu-cloud/disk-and-network/).
 - An environment: a framework image, a base image with CUDA drivers, or a VM when that machine can run one.
 
-There is no shared network volume and no separate MLOps product on this console. Data on the instance disk is deleted when you terminate the machine. Objects you need to keep go in [Storage](/docs/storage/).
+There is no shared network volume and no separate MLOps product on this console. Data on the instance disk is deleted when the instance is terminated for any reason, including a manual delete, a low wallet balance, or host reclaim. That data cannot be recovered. Store files you need to keep on [Global Drive](/docs/storage/).
 
 ## In this section
 

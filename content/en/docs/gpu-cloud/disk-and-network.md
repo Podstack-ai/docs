@@ -14,7 +14,7 @@ keywords:
 
 # Disk and network
 
-Each instance has its own disk. Terminating the instance deletes that disk. There is no shared filesystem. Objects that should outlive the instance go in [Storage](/docs/storage/).
+Each instance has its own disk. Terminating the instance for any reason deletes that disk, including a manual delete, a low wallet balance, or host reclaim. That data cannot be recovered. There is no shared filesystem. Store models, weights, datasets, checkpoints, outputs, and uploads on [Global Drive](/docs/storage/), which persists independently of instances. See [Upload and download](/docs/storage/upload-download/) and [Mount](/docs/storage/mount/).
 
 ## Disk
 

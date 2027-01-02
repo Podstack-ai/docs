@@ -75,6 +75,12 @@
   --callout-info-color: #FEFBF8;
   --callout-info-anchor: #FFE9D9;
   --callout-info-anchor-text-shadow: .4px 0 .8px black;
+
+  --callout-warning-background: #923002;
+  --callout-warning-foreground: rgba(0, 0, 0, .08);
+  --callout-warning-color: #FEFBF8;
+  --callout-warning-anchor: #FFE9D9;
+  --callout-warning-anchor-text-shadow: .4px 0 .8px black;
 }
 
 :root[data-color="dark"] {
