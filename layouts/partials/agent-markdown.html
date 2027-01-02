@@ -11,6 +11,7 @@ lastmod: {{ .Lastmod.Format "2006-01-02" }}
 
 {{- $base := strings.TrimSuffix "/" site.BaseURL -}}
 {{- $body := .RawContent -}}
+{{- $body = replaceRE `(?s)\{\{<\s*blockquote\s+"[^"]*"\s*>\}\}\s*(.*?)\s*\{\{<\s*/blockquote\s*>\}\}` "> $1" $body -}}
 {{- $body = replace $body "](/" (printf "](%s/" $base) -}}
 {{- $body = replace $body "href=\"/" (printf "href=\"%s/" $base) -}}
 {{- $body = replaceRE `(?s)<!--.*?-->` "" $body | strings.TrimSpace -}}

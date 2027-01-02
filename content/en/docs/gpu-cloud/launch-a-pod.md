@@ -21,6 +21,8 @@ You need a [wallet balance](/docs/billing/wallet/) that covers the first hour, a
 
 The instance shows up under [Instances](/docs/gpu-cloud/instances/) when it boots.
 
+The instance disk is deleted when the instance is terminated for any reason, including a manual delete, a low wallet balance, or host reclaim. That data cannot be recovered. Store models, weights, datasets, checkpoints, outputs, and uploads on [Global Drive](/docs/storage/). Use a Trusted instance (also shown as Secured) for a long-running job, and keep enough [wallet balance](/docs/billing/wallet/) for the planned run time.
+
 ## Wizard
 
 **Region.** Leave "Any region, cheapest price" on, or pick a region that has a free machine. The console already has labels for `ca-central`, `us-central`, `us-east`, `us-west`, `eu-west`, `eu-east`, `asia-pacific`, and `india-south`. Any other id is shown from its name. Only regions with stock appear.

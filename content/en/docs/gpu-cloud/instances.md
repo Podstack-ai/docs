@@ -33,9 +33,9 @@ A dedicated IP, when you added one, is listed under the SSH command with its por
 
 ## Terminate
 
-The trash control terminates the instance and stops the per-second charge. Data on the instance disk is deleted.
+The trash control terminates the instance and stops the per-second charge. Data on the instance disk is deleted. That data cannot be recovered. The disk is also deleted when the instance is terminated for a low wallet balance or host reclaim.
 
-If the project wallet cannot cover the machine, Podstack terminates running instances. You get a low-balance email while there is still about two hours of runway, and again at about thirty minutes. Add credits on [Billing](/docs/billing/wallet/) before that if you need the disk.
+If the project wallet cannot cover the rest of a running instance's current billed hour plus one more hour, Podstack emails owners and admins and deletes the instance at the end of its current hour unless they top up first. If the balance is zero or cannot cover the next 6 minutes of current usage, running instances are terminated. You also get a low-balance email at about two hours of runway, and again at about thirty minutes. Add credits on [Billing](/docs/billing/wallet/) before that. Store files you need to keep on [Global Drive](/docs/storage/).
 
 ## Schedules
 

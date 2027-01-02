@@ -83,7 +83,7 @@ podstack storage push datasets weights ./data --recursive
 
 ## After the machine stops
 
-The instance disk is deleted when you terminate the instance, when an off schedule stops it, or when a deletion rule deletes it. The bucket is not. On the next VM, pick the same bucket at launch, or mount it again, and the files are in the folder.
+The instance disk is deleted when you terminate the instance, when an off schedule stops it, when a deletion rule deletes it, when the instance is terminated for a low wallet balance, or when the host reclaims the machine. That disk data cannot be recovered. The bucket is not deleted. On the next VM, pick the same bucket at launch, or mount it again, and the files are in the folder.
 
 Re-uploading the same key or the same content is a new upload and is billed again. The charge is taken when the upload completes. Deleting a file does not refund that prepaid period. See [Pricing](/docs/storage/pricing/).
 

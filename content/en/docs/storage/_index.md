@@ -18,6 +18,10 @@ keywords:
 
 Podstack Storage is S3-compatible object storage. The console and podstack.ai call it **Global Drive**. The endpoint is `https://storage.podstack.ai`. Clients sign requests with SigV4. A storage access key id is prefixed `PS`.
 
+{{< blockquote "warning" >}}
+**⚠️** **Instance disks are deleted and cannot be recovered.** An instance's local disk is deleted when the instance is terminated for any reason, including a manual delete, a low wallet balance, or host reclaim. Store critical data on Global Drive, which persists independently of instances. That includes models, weights, datasets, checkpoints, outputs, and uploads. See [Upload and download](/docs/storage/upload-download/), [Mount](/docs/storage/mount/), and the [Quickstart](/docs/storage/quickstart/). Use Trusted instances (also shown as Secured) for long-running jobs. Keep enough [wallet balance](/docs/billing/wallet/) for the planned run time.
+{{< /blockquote >}}
+
 A bucket lives in Storage. The disk on a GPU instance is separate. Terminating that instance, an off schedule, and a deletion rule delete the instance disk. They leave buckets in place. See [Disk and network](/docs/gpu-cloud/disk-and-network/) and [Mount](/docs/storage/mount/).
 
 ## Endpoint
